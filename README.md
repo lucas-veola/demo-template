@@ -28,8 +28,6 @@ The demo includes **real photos of the business** to showcase an authentic look 
 
 You can preview the landing page demo directly in your browser:
 
-> _(Replace with live demo link if available)_
-
 ---
 
 ## Features
