@@ -44,11 +44,11 @@ You can preview the landing page demo directly in your browser:
 
 1. Clone the repository:
 
-`git clone https://github.com/your-username/veola-landing-page-template.git`
+`git clone https://github.com/lucas-veola/demo-template.git`
 
 2. Navigate to the project directory:
 
-`cd veola-landing-page-template`
+`cd demo-template`
 
 3. Open `index.html` in your preferred browser to view the demo.
 
@@ -57,16 +57,16 @@ You can preview the landing page demo directly in your browser:
 ## Usage
 
 - Use this template as the **front-end base** for your web application.
-- Replace the images in the `assets/images` folder with your own business photos if needed.
+- Replace the images in the `assets/img` folder with your own business photos if needed.
 - Update the text content in `index.html` to reflect your brand and services.
-- Customize styles in `style.css` to match your visual identity.
+- Customize inner styles to match your visual identity.
 
 ---
 
 ## Customization
 
-- **Colors & Fonts:** Modify `style.css` to change colors, fonts, and other styles.
-- **Images:** Replace the images in `assets/images` with your own high-quality photos.
+- **Colors & Fonts:** Modify inner styles to change colors, fonts, and other styles.
+- **Images:** Replace the images in `assets/img` with your own high-quality photos.
 - **Sections:** Add or remove sections in `index.html` to match your content requirements.
 - **Scripts:** Include your own JavaScript files for interactive features.
 
@@ -90,8 +90,8 @@ This project is licensed under the [MIT License](LICENSE).
 
 For questions or support regarding this template, contact **Veola Fitness Center**:
 
-- **Website:** [https://veola.ee](https://veola.ee)
-- **Email:** info@veola.ee
+- **Website:** [https://www.veola.fit](https://www.veola.fit) (Upcoming)
+- **Email:** info@veola.fit
 
 ---
 
