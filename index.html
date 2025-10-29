@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Veola Fit – Transform Your Health, Your Way</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Google Fonts -->
+    <!-- Google Fonts: Poppins (headings) + Roboto (body) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --teal: #1abc9c;
+        --charcoal: #2c3e50;
+        --orange: #e67e22;
+        --sky: #5dade2;
+      }
+
+      body {
+        font-family: "Roboto", sans-serif;
+        font-size: 16px; /* base font */
+        line-height: 1.6;
+        color: var(--charcoal);
+        background-color: #fff;
+        scroll-behavior: smooth;
+      }
+      h1 {
+        font-family: "Poppins", sans-serif;
+        font-weight: 800;
+        font-size: 3rem; /* hero title */
+      }
+
+      h2 {
+        font-family: "Poppins", sans-serif;
+        font-weight: 700;
+        font-size: 2.25rem; /* section titles */
+      }
+
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: "Poppins", sans-serif;
+        font-weight: 600;
+      }
+
+      p,
+      li,
+      a {
+        font-family: "Roboto", sans-serif;
+        font-size: 1rem;
+      }
+
+      .btn-veola {
+        font-family: "Poppins", sans-serif;
+        font-weight: 700;
+        font-size: 1.1rem;
+      }
+      /* Hero Section */
+      .hero {
+        background: linear-gradient(
+            rgba(44, 62, 80, 0.7),
+            rgba(44, 62, 80, 0.7)
+          ),
+          url("assets/img/building-exterior.jpg") center/cover no-repeat;
+        color: white;
+        text-align: center;
+        padding: 120px 20px;
+      }
+      .hero h1 {
+        font-size: 3rem;
+        font-weight: 700;
+      }
+      .hero p {
+        font-size: 1.25rem;
+        margin-top: 15px;
+      }
+      .btn-veola {
+        background-color: var(--orange);
+        color: white;
+        font-weight: 600;
+        border: none;
+        border-radius: 30px;
+        padding: 12px 30px;
+      }
+      .btn-veola:hover {
+        background-color: #cf6f1c;
+      }
+
+      /* Section Headers */
+      section {
+        padding: 80px 0;
+      }
+      section h2 {
+        color: var(--charcoal);
+        font-weight: 700;
+        margin-bottom: 40px;
+        text-align: center;
+      }
+
+      /* Cards & Images */
+      .service-card {
+        border: none;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        transition: transform 0.2s ease;
+      }
+      .service-card:hover {
+        transform: translateY(-5px);
+      }
+      .team-photo,
+      .interior-photo {
+        width: auto;
+        border-radius: 12px;
+        object-fit: cover;
+        margin-bottom: 20px;
+      }
+
+      /* Contact Section */
+      .contact-info {
+        background-color: var(--charcoal);
+        color: white;
+        padding: 60px 20px;
+      }
+      .contact-info a {
+        color: var(--teal);
+        text-decoration: none;
+      }
+      .contact-info a:hover {
+        text-decoration: underline;
+      }
+
+      footer {
+        background-color: #111;
+        color: #bbb;
+        text-align: center;
+        padding: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Hero -->
+    <header class="hero">
+      <div class="container">
+        <h1>Veola Fit</h1>
+        <p>Transform Your Health, Your Way</p>
+        <a href="#services" class="btn btn-veola mt-4">Explore Our Services</a>
+      </div>
+    </header>
+
+    <!-- About -->
+    <section id="about">
+      <div class="container">
+        <h2>About Veola</h2>
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <p>
+              Founded in 2025 and based in Tallinn, Estonia,
+              <strong>Veola</strong> is a modern, friendly, and youthful fitness
+              service company. We specialize in
+              <strong>personal training courses</strong> and our signature
+              <strong>3-in-1 packages</strong> that combine training, nutrition
+              guidance, and progress evaluation.
+            </p>
+            <p>
+              We cater to beginners, office professionals, and fitness
+              enthusiasts who want to enhance their lifestyle and long-term
+              wellness. Our approach focuses on balance, motivation, and real
+              progress.
+            </p>
+          </div>
+          <div class="col-md-6">
+            <img
+              src="assets/img/interior.jpg"
+              alt="Veola Interior"
+              class="interior-photo"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" style="background-color: #f9f9f9">
+      <div class="container">
+        <h2>Our Services</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card service-card p-4 text-center">
+              <img
+                src="assets/img/training.png"
+                alt="Personal Training"
+                class="mb-3"
+                style="border-radius: 10px"
+              />
+              <h5>Personal Training</h5>
+              <p>
+                Tailored one-on-one sessions led by certified professionals,
+                designed for your unique goals and fitness level.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card service-card p-4 text-center">
+              <img
+                src="assets/img/3in1-package.jpg"
+                alt="3-in-1 Package"
+                class="mb-3"
+                style="border-radius: 10px"
+              />
+              <h5>3-in-1 Packages</h5>
+              <p>
+                Our flagship program combining training, nutrition advice, and
+                progress evaluation for complete health transformation.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card service-card p-4 text-center">
+              <img
+                src="assets/img/equipment.jpg"
+                alt="Fitness Equipment"
+                class="mb-3"
+                style="border-radius: 10px"
+              />
+              <h5>Fitness Equipment</h5>
+              <p>
+                We offer high-quality fitness gear to help you continue training
+                at home or in your personal gym space.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section id="team">
+      <div class="container text-center">
+        <h2>Meet Our Team</h2>
+        <img
+          src="assets/img/team.png"
+          alt="Veola Team"
+          class="team-photo mb-4"
+        />
+        <p>
+          Our team of five passionate professionals provides multilingual
+          support in <strong>English, Estonian, and Russian</strong>. We’re
+          committed to helping you stay motivated and reach your fitness goals.
+        </p>
+      </div>
+    </section>
+
+    <!-- Membership -->
+    <section id="membership" style="background-color: var(--sky); color: white">
+      <div class="container text-center">
+        <h2>Membership & Benefits</h2>
+        <p>
+          Join Veola Fit to access our full range of training sessions, progress
+          tracking, and personalized nutrition guidance.
+        </p>
+        <img
+          src="assets/img/membership-card.png"
+          alt="Veola Membership Card"
+          class="img-fluid rounded mt-3"
+          style="max-width: 350px"
+        />
+        <div class="mt-4">
+          <a href="#contact" class="btn btn-veola">Get Started</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact-info">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <div class="row">
+          <div class="col-md-6">
+            <h5>Headquarters</h5>
+            <p>Kesk tn 16, 40231 Sillamäe, Ida-Viru maakond, Estonia</p>
+            <h5>Operating Hours</h5>
+            <p>Mon–Fri: 6:00–9:30 & 17:30–22:00<br />Sat–Sun: 8:00–21:00</p>
+          </div>
+          <div class="col-md-6">
+            <h5>Contact</h5>
+            <p>
+              Phone: <a href="tel:+37255666337">+372 5566 6337</a><br />Email:
+              <a href="mailto:info@veola.fit">info@veola.fit</a>
+            </p>
+            <h5>Follow Us</h5>
+            <p>LinkedIn: Coming soon</p>
+            <h5>Payments</h5>
+            <p>We accept all common payment methods.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 Veola Fit. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Example JS placeholder for any interactive features (like contact form or scroll effects)
+      console.log("Veola Fit landing page loaded.");
+    </script>
+  </body>
+</html>
